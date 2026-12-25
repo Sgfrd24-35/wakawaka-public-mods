@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "reference": "private-main",
+  "mods": [
+    {
+      "fileName": "Clumps-neoforge-26.3-26.3.2.jar",
+      "sha256": "18d65f554984a81a4dfe5f5e4038298ae02e6d8cc66870469305e8fae2a1fb79"
+    },
+    {
+      "fileName": "[26.3][neoForge-26.3.0.76]mod_CutAllSMP_v2.5.3.jar",
+      "sha256": "cac6a648a3dc8eedbaf48499e85b72d4d0900fcb7c41bbc6a5298756620f652c"
+    },
+    {
+      "fileName": "[26.3][neoForge-26.3.0.76]mod_MineAllSMP_v2.6.6.jar",
+      "sha256": "d7334dbb5bd7c273bc2123f0a19f0f79b28216659524fd0eab03d6a3e9f9ee91"
+    },
+    {
+      "fileName": "[26.3][neoForge-26.3.0.76]mod_StorageBox_v3.2.5.jar",
+      "sha256": "3898dd2c4c4eb4c3ab60a9b7b628c48ea906f1693a333848da8176c56b5057d5"
+    },
+    {
+      "fileName": "bulk_villager_trade-1.1.26.3.jar",
+      "sha256": "1545e27ab02381f36b26be5c90908aae7f21f4cf891b4804c352cb2143048f2d"
+    },
+    {
+      "fileName": "chunkloaders-1.2.9-neoforge-mc26.3.jar",
+      "sha256": "3cd72199a8a7f8389a2e7b7f177ec2e0e6f8344b755c360b4a1c4edaee727be1"
+    },
+    {
+      "fileName": "fzzy_config-0.7.7+fix3+26.3+neoforge.jar",
+      "sha256": "f0d86811e10a46bb5603e8756b1bb6c5f5e246e4fdc08f6dff9e1f696cb9c7e2"
+    },
+    {
+      "fileName": "glassfences-1.0.1.jar",
+      "sha256": "2292c4f5a0e2c84093079708cbea29dfadacdb58646646369cb447bb035d32fd"
+    },
+    {
+      "fileName": "immersive_paintings-neoforge-26.3-0.8.2.jar",
+      "sha256": "64225ea714f0e2aa35176278e047daecc8d84e84ca0f42b1cb199ffd44fedb5c"
+    },
+    {
+      "fileName": "infinitepouch-1.3.1.jar",
+      "sha256": "7335b7fb82e83b04afa1afb9574c26c05f9e3d4118165c8674a1bf1346e855d2"
+    },
+    {
+      "fileName": "inventorysorter-26.3-28.0.6.jar",
+      "sha256": "0a1ee08166cb7a1e577a6979b08b4ab9dbf910a5e8b191fb62d08295e215dd81"
+    },
+    {
+      "fileName": "jei-26.3-neoforge-31.25.0.136.jar",
+      "sha256": "5f9044dfe9be8496857075a505efb8dc8393dc73ba86917aa39db598d4ce12e0"
+    },
+    {
+      "fileName": "journeymap-neoforge-26.3-6.0.12.jar",
+      "sha256": "a7e99f17a397c3ca3629c5c2964fcb873ed32e8a9288d90c337152d8074a128e"
+    },
+    {
+      "fileName": "just-hammers-neoforge-26.3.0.1.jar",
+      "sha256": "775af2807c40372873a3b44dcedcbb7356a36e22462ce147ef781f3f8011a1ee"
+    },
+    {
+      "fileName": "libIPN-neoforge-26.3-6.9.0.jar",
+      "sha256": "49bd1a8f96720c9bc21b0db67047657d9f57667dbf20d09a7466a0349b51a99c"
+    },
+    {
+      "fileName": "mezz_config-26.3-neoforge-0.7.3-standalone.jar",
+      "sha256": "dd53947d96c9cdaaf760d713b6c8f37d6622e433505f03d655e4f4bde533155d"
+    },
+    {
+      "fileName": "nanite-library-neoforge-26.3.0.6.jar",
+      "sha256": "66bb7e4afc5b3a0c0730d89a9274634f19fc68897be3982d3fc3157fea32681c"
+    },
+    {
+      "fileName": "original_weapons-0.1.2.jar",
+      "sha256": "70b056230111630bb54323cf76b08f817551408ba6f9280692606ff94d824780"
+    },
+    {
+      "fileName": "supermartijn642configlib-1.1.8-neoforge-mc26.3.jar",
+      "sha256": "70b2aeed2157dcfb1cc1a5601db4c42403b442de592e485bda35a6e9256acbb6"
+    },
+    {
+      "fileName": "supermartijn642corelib-1.1.27-neoforge-mc26.3.jar",
+      "sha256": "4728d8b1705147c72636db83f26ee485fa30cff4a21cb049d57622c4ef087c45"
+    },
+    {
+      "fileName": "takuson-1.9.0.jar",
+      "sha256": "41bf0298b799fd0704ca1b6c427905f96c8f4edb6399007860bf30d836e437eb"
+    }
+  ]
+}
